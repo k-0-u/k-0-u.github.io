@@ -1,0 +1,41 @@
+body{
+    background-color: black;
+    color: white;
+    font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif
+}
+
+a:link{
+    color:#9FD0DE;
+}
+
+a:visited{
+    color:#8AC2DD
+}
+
+a:active{
+    color:#FAA700;
+}
+.E{
+    display: inline-block; 
+    transform: scaleX(-1);
+}
+.A{
+    display: inline-block; 
+    transform: translateY(3.3%) scaleY(-1);
+}
+.a { /*このCSSは https://ja.wikipedia.org/wiki/Template:LaTeX より引用、改行など追加。*/
+    text-transform: uppercase;
+    font-size: 70%;
+    margin-left: -0.36em;
+    vertical-align: 0.3em;
+    line-height: 0;
+    margin-right: -0.15em;
+}
+.e { /*このCSSは https://ja.wikipedia.org/wiki/Template:LaTeX より引用、改行など追加。なお、marginr-rightは変更。（下記参照）*/
+    text-transform: uppercase;
+    margin-left: -0.1667em;
+    vertical-align: -0.5ex;
+    line-height: 0;
+    /*margin-right: -0.125em;*/ /*元*/
+    margin-right: -0.05em; /*変更。margin-rightを-0.125emから-0.05emに変更*/
+}

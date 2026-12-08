@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HP</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="main.css">
+        <style id="lang-css">
+            [lang="JA"]{
+                display: none;
+            }
+            [lang="EN"]{
+                display: revert;
+            }
+        </style>
+    </head>
+    <body>
+        <button onclick="l('JA')">JA</button> <button onclick="l('EN')">EN</button> <span lang="JA" style="font-size: small; text-align: right;">直訳っぽいけど許して</span>
+        
+        <hr>
+        
+        <h1 lang="EN">Welcome to my page!!!!</h1>
+        <h1 lang="JA">私のページへようこそ!!!!</h1>
+        
+        <h2 lang="EN">Sub pages:</h2>
+        <h2 lang="JA">サブページ:</h2>
+        <ul>
+            <li>
+                <a href="./L2L">
+                    L<span class="E">E</span><span class="A">A</span>N 
+                    → 
+                    L<span class="a">A</span>T<span class="e">E</span>X 
+                    Converter
+                </a> : 
+                <span lang="EN">In progress...</span><span lang="JA">作成中...</span>
+            </li>
+        </ul>
+
+        <script src="main.js"></script>
+    </body>
+</html>
